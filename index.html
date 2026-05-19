@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Seleção Senegalesa de Futebol</title>
+</head>
+<body>
+    <h1>Senegal</h1>
+<div class="div1">
+<img src="FSenegalaiseF.png">
+<input type="text" id="comandante" placeholder="Assinatura do Treinador">
+<button onclick="assumirCargo()">Assumuir Cargo</button>
+
+</div>
+
+<div class="div2">
+    <img src="FSenegalaiseF.png">
+    <input type="text" id="jogadores" placeholder="Nome do Jogador">
+    <button onclick="convocar()">Convocar</button>
+    <br>
+    <br>
+    <button onclick="SortearCapitao()">Sortear Capitão</button>
+<h3 class="msg" id="msg"></h3>
+<h3 class="msg" id="capitaoSorteado"></h3>
+
+<ul id="listaJogadores">
+    
+</ul>
+
+</div>
+<div class="div3">
+    <h2 class="msg">Fase de Grupos</h2>
+    <input type="number" placeholder="Vitórias" id="vitorias">
+    <input type="number" placeholder="Empates" id="empates">   
+    <input type="number" placeholder="Derrotas" id="derrotas">   
+    <button onclick="classificacao()">Calcular Classificação</button>
+    <h3 class="verde" id="classificado"></h3>
+    <h3 class="vermelho" id="eliminado"></h3>
+    <button  onclick="secreto()" class="secreto">Área Secreta</button>
+</div>
+<div class="div4">
+    <img src="FSenegalaiseF.png">
+    <button onclick="relatorio()">Relatório de Desempenho</button>
+
+
+
+</div>
+
+<script src="js.js"></script>
+
+</body>
+</html>

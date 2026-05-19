@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #00853f, #fcd116, #e31b23); /* cores do Senegal */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* título */
+h1 {
+    margin-top: 20px;
+    color: white;
+    font-size: 40px;
+}
+
+/* caixas principais */
+.div2{
+    display: none;
+}
+.div1, .div2, .div3, .div4 {
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.div3, .div4{
+    display: none;
+}
+
+/* imagem */
+.div1 img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+.div2 img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+.div4 img {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+/* inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* botões */
+button {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #16a34a;
+}
+
+/* mensagem */
+.msg {
+    color: #fcd116;
+    margin-top: 10px;
+}
+
+/* lista */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    background-color: #1e293b;
+    margin-bottom: 6px;
+    padding: 8px;
+    border-radius: 6px;
+    color: white;
+}
+
+/* botão para remover jogadores */
+.btn-remover{
+
+    width: 6%;
+     padding: 5px;
+    margin-top: 5px;
+    background-color: #c52222;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-remover:hover{
+    background-color: #e31b23;
+}
+.verde{
+    color: #04ff0d;
+}
+.vermelho{
+    color: red;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+.secreto{
+        background-color: rgba(255,255,255,0.08);
+    color: #d1d5db;
+    border: 1px solid rgba(255,255,255,0.15);
+
+    width: 140px;
+    padding: 7px;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.25s,
+        transform 0.2s,
+        opacity 0.2s;
+
+    opacity: 0.6;
+
+    margin-top: 25px;
+}
+
+.secreto:hover{
+    background-color: rgba(255,255,255,0.15);
+
+    opacity: 1;
+
+    transform: scale(1.04);
+}
